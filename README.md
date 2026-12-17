@@ -13,7 +13,12 @@ Made by CJ and Bowen.
 | Folder or file | What it is |
 | --- | --- |
 | `index.html` | The website prototype (this is what GitHub Pages shows) |
-| `brand/` | Logo files and the brand guide |
+| `app.html` | Clickable mockup of the companion app |
+| `brand/` | Logo mark, app icon and brand board (`brand-board.png`) |
+| `product/` | Labeled diagram of what's inside the pad |
+| `research/` | Customer interview questions and notes, competitor research, price chart |
+| `financials/` | Cost per pad, profit per pad and break-even estimate |
+| `pitch/` | 2-minute pitch script and likely questions |
 | `deliverables/` | Our Business Canvas Project deliverables |
 
 ## The product
@@ -39,3 +44,8 @@ Font: [Nunito](https://fonts.google.com/specimen/Nunito) (free on Google Fonts)
 The live site is at `https://csorrentino1493-maker.github.io/quietwake/` once GitHub Pages is turned on (Settings → Pages → Deploy from a branch → `main` / root).
 
 Note: the pre-order form is a demo. It doesn't collect payments or send anything.
+
+## Changelog
+
+- **Dec 17, 2026:** Added the app mockup, pad diagram, brand board, customer interview guide, competitor research and price chart, unit economics and pitch script.
+- **Dec 17, 2026:** Created the repo with the website, logo files and README.

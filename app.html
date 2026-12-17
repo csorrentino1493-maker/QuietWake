@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>QuietWake app mockup</title>
+<meta name="claude:search" content="A clickable phone mockup of the QuietWake companion app. Visitors can switch alarms on and off, add a new alarm, set vibration strength and test the pad, all inside a phone frame on a night-blue page.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@300;400;600;800;900&display=swap" rel="stylesheet">
+<style>
+:root{--night:#1B2A4A;--purple:#5B4FC4;--lav:#C9C3F2;--gold:#F4B860}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--night);color:#fff;font:17px/1.55 'Nunito',system-ui,sans-serif;overflow-x:clip}
+a{color:var(--gold)}
+button,input{font:inherit}
+button:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.page{max-width:1100px;margin:0 auto;padding:32px 20px 64px;display:flex;flex-wrap:wrap;gap:48px;align-items:center}
+.top{max-width:1100px;margin:0 auto;padding:20px 20px 0;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.logo{color:#fff;text-decoration:none;font-size:24px;font-weight:300}.logo b{font-weight:900;color:var(--gold)}
+.txt{flex:1 1 320px;display:flex;flex-direction:column;gap:16px}
+.txt h1{font-size:clamp(34px,5vw,52px);line-height:1.05;margin:0;font-weight:900}
+.txt p{margin:0;color:#DCD8F7}
+.txt ul{margin:0;padding-left:20px;color:#DCD8F7}
+.note{font-size:14px;color:#B4B0DA}
+</style>
+</head>
+<body>
+<div class="top">
+  <a class="logo" href="index.html">Quiet<b>Wake</b></a>
+  <a href="index.html">← Back to the website</a>
+</div>
+
+<style>
+.phone{flex:0 1 380px;margin:0 auto;background:#0E1528;border-radius:48px;padding:14px;box-shadow:0 30px 60px -20px rgba(0,0,0,.6)}
+.screen{background:#F6F5FC;color:#1B2A4A;border-radius:36px;min-height:740px;padding:28px 20px 20px;display:flex;flex-direction:column;gap:16px;overflow:hidden}
+.bar{display:flex;justify-content:space-between;align-items:center}
+.bar h2{margin:0;font-size:28px;font-weight:900}
+.pill{display:flex;align-items:center;gap:6px;font-size:13px;font-weight:800;color:#2E7D4F;background:#E3F4EA;border-radius:999px;padding:4px 10px}
+.pill i{width:8px;height:8px;border-radius:50%;background:#2E9E5B}
+.alarm{background:#fff;border:1px solid #E2DFF3;border-radius:20px;padding:14px 16px;display:flex;align-items:center;gap:12px}
+.alarm .t{font-size:34px;font-weight:300;line-height:1}
+.alarm .t b{font-size:16px;font-weight:800;margin-left:4px}
+.alarm .d{font-size:13px;color:#4A5470;font-weight:600}
+.alarm.off .t,.alarm.off .d{opacity:.45}
+.sw{margin-left:auto;width:56px;height:34px;border-radius:999px;border:0;background:#D6D3E6;position:relative;cursor:pointer;flex:none}
+.sw::after{content:"";position:absolute;top:4px;left:4px;width:26px;height:26px;border-radius:50%;background:#fff;transition:left .2s}
+.sw[aria-checked=true]{background:var(--purple)}.sw[aria-checked=true]::after{left:26px}
+.del{border:0;background:none;color:#4A5470;cursor:pointer;width:36px;height:44px;font-size:20px;flex:none}
+.card{background:#fff;border:1px solid #E2DFF3;border-radius:20px;padding:16px;display:flex;flex-direction:column;gap:10px}
+.card label{font-weight:800;font-size:15px}
+.row{display:flex;gap:10px;align-items:center}
+.row input[type=time]{flex:1;font-size:22px;font-weight:700;border:2px solid #E2DFF3;border-radius:12px;padding:6px 10px;color:#1B2A4A;background:#F6F5FC;min-height:48px}
+.btn{min-height:48px;border-radius:999px;border:0;padding:0 18px;font-weight:800;cursor:pointer}
+.add{background:var(--night);color:#fff}
+.test{background:var(--gold);color:#1B2A4A;width:100%}
+input[type=range]{accent-color:var(--purple);width:100%;height:30px}
+.lv{display:flex;justify-content:space-between;font-size:12px;color:#4A5470;font-weight:700}
+.pad{height:70px;border-radius:999px;background:#EDEBFA;display:grid;place-items:center;font-size:13px;font-weight:800;color:#4A5470}
+.pad.on{animation:sh .12s linear infinite;background:var(--lav);color:#1B2A4A}
+@keyframes sh{25%{transform:translateX(-3px)}75%{transform:translateX(3px)}}
+.batt{font-size:13px;color:#4A5470;font-weight:700;text-align:center;margin-top:auto}
+</style>
+<main class="page">
+  <div class="txt">
+    <h1>The QuietWake app</h1>
+    <p>This is a clickable mockup of the free companion app. Try it on the phone:</p>
+    <ul>
+      <li>Turn alarms on and off with the switches</li>
+      <li>Add a new alarm or delete one</li>
+      <li>Set how strong the vibration gets</li>
+      <li>Press Test to feel (well, see) the pad buzz</li>
+    </ul>
+    <p>Alarms are saved on the pad itself, so it still wakes you if your phone dies.</p>
+    <p class="note">Prototype for our AP Business class project. The pad status and battery level are sample values.</p>
+  </div>
+
+  <div class="phone">
+    <div class="screen">
+      <div class="bar"><h2>Alarms</h2><span class="pill"><i></i>Pad connected</span></div>
+      <div id="list" style="display:flex;flex-direction:column;gap:10px"></div>
+      <div class="card">
+        <label for="newTime">New alarm</label>
+        <div class="row"><input type="time" id="newTime" value="08:30"><button class="btn add" id="addBtn" type="button">Add</button></div>
+      </div>
+      <div class="card">
+        <label for="str">Max vibration: <span id="strName">Medium</span></label>
+        <input type="range" id="str" min="1" max="5" value="3">
+        <div class="lv"><span>Gentle</span><span>Strong</span></div>
+        <div class="pad" id="pad" aria-live="polite">Pad is resting</div>
+        <button class="btn test" id="testBtn" type="button">Test vibration</button>
+      </div>
+      <p class="batt">Pad battery 82% · about 17 days left</p>
+    </div>
+  </div>
+</main>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const names=['Very gentle','Gentle','Medium','Strong','Very strong'];
+let alarms=[{t:'07:00',d:'Mon–Fri · 8 AM class',on:true},{t:'10:30',d:'Weekends',on:false}];
+const fmt=t=>{let[h,m]=t.split(':').map(Number);const ap=h<12?'AM':'PM';h=h%12||12;return[h+':'+String(m).padStart(2,'0'),ap]};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const draw=()=>{
+  $('list').innerHTML=alarms.map((a,i)=>{const[t,ap]=fmt(a.t);return `<div class="alarm${a.on?'':' off'}"><div><div class="t">${t}<b>${ap}</b></div><div class="d">${esc(a.d)}</div></div><button class="sw" role="switch" aria-checked="${a.on}" aria-label="Alarm ${t} ${ap}" data-i="${i}"></button><button class="del" aria-label="Delete ${t} ${ap} alarm" data-del="${i}">×</button></div>`}).join('');
+  save();
+};
+$('list').addEventListener('click',e=>{
+  const s=e.target.closest('[data-i]'),d=e.target.closest('[data-del]');
+  if(s){alarms[+s.dataset.i].on=!alarms[+s.dataset.i].on;draw()}
+  if(d){alarms.splice(+d.dataset.del,1);draw()}
+});
+$('addBtn').addEventListener('click',()=>{const t=$('newTime').value;if(!t)return;alarms.push({t,d:'Every day',on:true});alarms.sort((a,b)=>a.t.localeCompare(b.t));draw()});
+$('str').addEventListener('input',()=>{$('strName').textContent=names[$('str').value-1];save()});
+let timer=null;
+$('testBtn').addEventListener('click',()=>{
+  const pad=$('pad');
+  if(timer){clearTimeout(timer);timer=null;pad.classList.remove('on');pad.textContent='Pad is resting';$('testBtn').textContent='Test vibration';return}
+  if(!matchMedia('(prefers-reduced-motion: reduce)').matches)pad.classList.add('on');
+  pad.textContent='Buzzing: '+names[$('str').value-1];$('testBtn').textContent='Stop';
+  timer=setTimeout(()=>{pad.classList.remove('on');pad.textContent='Pad is resting';$('testBtn').textContent='Test vibration';timer=null},4000);
+});
+const save=()=>{try{localStorage.setItem('qw-app',JSON.stringify({alarms,str:$('str').value}))}catch(e){}window.claude?.hot?.snapshot?.(()=>({alarms,str:$('str').value}))};
+const start=d=>{
+  let s=d&&d.alarms?d:null;
+  if(!s){try{s=JSON.parse(localStorage.getItem('qw-app'))}catch(e){}}
+  if(s&&Array.isArray(s.alarms))alarms=s.alarms.filter(a=>a&&/^\d\d:\d\d$/.test(a.t)).map(a=>({t:a.t,d:String(a.d||''),on:!!a.on}));
+  if(s&&s.str)$('str').value=s.str;
+  $('strName').textContent=names[$('str').value-1];
+  draw();
+};
+window.claude?.hot?.ready?window.claude.hot.ready(start):start(window.claude?.hot?.data??{});
+}
+</script>
+</body>
+</html>
