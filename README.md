@@ -6,7 +6,7 @@ QuietWake is a thin vibrating pad that slips under your pillow and wakes you wit
 
 This repo holds everything for the QuietWake business: the website prototype, brand files and our AP Business with Personal Finance Business Canvas Project work.
 
-Made by [YOUR NAME] and Bowen.
+Made by CJ and Bowen.
 
 ## What's in here
 
@@ -36,6 +36,6 @@ Font: [Nunito](https://fonts.google.com/specimen/Nunito) (free on Google Fonts)
 
 ## Website
 
-The live site is at `https://YOUR-USERNAME.github.io/quietwake/` once GitHub Pages is turned on (Settings → Pages → Deploy from a branch → `main` / root).
+The live site is at `https://csorrentino1493-maker.github.io/quietwake/` once GitHub Pages is turned on (Settings → Pages → Deploy from a branch → `main` / root).
 
 Note: the pre-order form is a demo. It doesn't collect payments or send anything.
